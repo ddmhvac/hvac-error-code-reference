@@ -12,8 +12,8 @@ Three rules before you touch anything:
 3. Gas smell or a CO alarm: leave first, call your gas utility or emergency services from outside.
 
 ## Reference guides
-- Carrier furnace codes, explained one by one: https://ddmhvac.com/brands/carrier/furnace/
-- What code 33 means and what to check first: https://ddmhvac.com/brands/carrier/furnace/33/
+- Carrier furnace codes, explained one by one: https://ddmhvac.com/brands/carrier/
+- What code 33 means and what to check first: https://ddmhvac.com/brands/carrier-33/
 
 ## About
 DDM HVAC publishes independent troubleshooting and repair-cost guides for U.S. homeowners. We are an information and referral service, not a local contracting company: when a repair needs a licensed technician, we connect homeowners with independent local pros through a partner network and may be compensated for referrals. Calls may be recorded. Main site: https://ddmhvac.com
